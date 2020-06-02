@@ -1,6 +1,6 @@
 # KeyTyper Simulator
 ## PROGRAM NAME     
-  KeyTyper Simulator
+  **KeyTyper Simulator**
 ## VERSION 
   **1.2.2.1**
 
